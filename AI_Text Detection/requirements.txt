@@ -1,0 +1,9 @@
+numpy>=2.0
+pandas
+scikit-learn==1.8.0
+scipy
+joblib
+openpyxl
+tqdm==4.66.5
+transformers==4.46.3
+huggingface_hub==0.30.2
